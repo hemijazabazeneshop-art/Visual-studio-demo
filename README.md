@@ -1,0 +1,2 @@
+# FOXBAT Visual Studio – TAIN
+Uploadujte sadržaj ovog foldera u GitHub repository. Settings → Pages → Deploy from a branch → main / (root) → Save. Otvorite dobijeni Pages URL. Originalni sajt je u folderu site. Panel je na početnoj strani repozitorijuma. Promene su privremene dok ne izvezete JSON; JSON sadrži i učitane medije. Pošaljite ga dizajneru ili ponovo učitajte u panel. Ne objavljuje izmene automatski na produkcijski sajt. Ne unosite poverljive fotografije u javni repozitorijum. GitHub Pages je statički hosting.
